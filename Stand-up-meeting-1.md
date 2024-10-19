@@ -12,11 +12,11 @@ In the coming period, our team plans to complete the drawing of high-fidelity pr
 ### Storyboard
 ### [Probe](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/probe.docx)
 ### 5 Interviews
-[Interview1](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview1.docx)
-[Interview2](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview2.docx)
-[Interview3](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview3.docx)
-[Interview4](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview4.docx)
-[Interview5](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Interview%205.docx)
+* [Interview1](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview1.docx)
+* [Interview2](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview2.docx)
+* [Interview3](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview3.docx)
+* [Interview4](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview4.docx)
+* [Interview5](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Interview%205.docx)
 ### [Literature Research & Analysis of similar applications](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Literature%20Garden%20management.docx)
 ### [Questionnaires](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Questionnaire%20analysis.docx)
 ### [Low-fidelity prototype](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/prototype.png)

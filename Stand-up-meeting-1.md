@@ -12,4 +12,5 @@ In the coming period, our team plans to complete the drawing of high-fidelity pr
 ### Storyboard
 ### 5 Interviews
 ### Literature Research & Analysis of similar applications
-### Questionnaires### [Low-fidelity prototype](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/prototype.png)
+### Questionnaires
+### [Low-fidelity prototype](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/prototype.png)

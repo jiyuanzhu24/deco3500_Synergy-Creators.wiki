@@ -13,4 +13,4 @@
 ### 5 Interviews
 ### Literature Research & Analysis of similar applications
 ### Questionnaires
-### Low-fidelity prototype
+### [Low-fidelity prototype](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/prototype.png)

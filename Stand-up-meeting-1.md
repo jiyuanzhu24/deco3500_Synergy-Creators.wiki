@@ -8,7 +8,7 @@
 ### In the coming period, our team plans to complete the drawing of high-fidelity prototypes, conduct user testing of high-fidelity prototypes, adjust and modify functions, make actual web pages, conduct user testing of web pages, and make final functional adjustments.
 
 # Detailed evidence
-### [Brainstorming&Mind mapping&Sketch](Ideation.docx)
+### [Brainstorming&Mind mapping&Sketch](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Ideation.docx)
 ### Storyboard
 ### 5 Interviews
 ### Literature Research & Analysis of similar applications

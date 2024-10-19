@@ -9,7 +9,7 @@ In the coming period, our team plans to complete the drawing of high-fidelity pr
 
 # Detailed evidence
 ### [Brainstorming&Mind mapping&Sketch](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Ideation.docx)
-### Storyboard
+### [Storyboard1](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/storyboard1.jpg) & [Storyboard2](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/storyboard2.jpg)
 ### [Probe](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/probe.docx)
 ### 5 Interviews
 * [Interview1](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview1.docx)

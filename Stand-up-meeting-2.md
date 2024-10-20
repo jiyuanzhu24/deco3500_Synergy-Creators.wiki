@@ -9,6 +9,6 @@ I can see there are some social features in there, right? How do you apply socia
 In the following period of time, we will complete user testing of the web page, supplement all necessary materials, complete the modification and optimization of the web page, and prepare the materials needed for the final trade show.
 
 # Detailed evidence
-### High-fidelity prototype
+### [High-fidelity prototype](https://www.figma.com/design/cv24Hya80C7FA7EDoRDmZ6/Untitled?node-id=0-1&node-type=canvas&t=9jCBL54U174yGPnf-0)
 ### [User Testing](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/User%20test2.docx)
 ### [Website](https://k2222350743-e7923fb80adb.herokuapp.com/register.html)

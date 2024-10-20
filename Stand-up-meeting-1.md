@@ -12,7 +12,7 @@ In the coming period, our team plans to complete the drawing of high-fidelity pr
 ### [Storyboard1](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/storyboard1.jpg) & [Storyboard2](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/storyboard2.jpg)
 ### [Probe](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/probe.docx)
 ### [Focus Group](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Focus%20Group.docx)
-### [Observation](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/3500%20Observation.docx)
+### [Observation](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/Exploratory%20Observation.docx)
 ### 5 Interviews
 * [Interview1](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview1.docx)
 * [Interview2](https://github.com/jiyuanzhu24/deco3500_garden-management/blob/main/interview2.docx)
